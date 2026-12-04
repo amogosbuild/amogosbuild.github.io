@@ -4,7 +4,7 @@
   "codename": "chocolatier",
   "supportedSystem": "Debian 13 amd64",
   "signingFingerprint": "AD0DEB95462DBF4C6C4F3A5571447013FAF2C774",
-  "generatedUtc": "2026-11-25T01:06:43.841046+00:00",
+  "generatedUtc": "2026-12-04T02:13:31.573956+00:00",
   "packages": [
     {
       "package": "amogos-archive-keyring",
@@ -93,6 +93,14 @@
       "filename": "pool/main/a/amogos-music/amogos-music_1.0.24~alpha2034_amd64.deb",
       "bytes": 9277252,
       "sha256": "606357284475f645947d178a31e99f7931abb7cdd475e61f8e8458efe49761ba"
+    },
+    {
+      "package": "amogos-music",
+      "version": "1.0.25~alpha2040",
+      "architecture": "amd64",
+      "filename": "pool/main/a/amogos-music/amogos-music_1.0.25~alpha2040_amd64.deb",
+      "bytes": 9503988,
+      "sha256": "422bc2da0c70ad01fd05f493118b62cafa3352ba933c78bc779e984e83ec4e49"
     },
     {
       "package": "amogos-notes",

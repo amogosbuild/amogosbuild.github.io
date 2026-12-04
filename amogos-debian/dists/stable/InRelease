@@ -6,23 +6,23 @@ Label: AmogOS 2 Pro
 Suite: stable
 Codename: chocolatier
 Version: 2.1
-Date: Wed, 25 Nov 2026 01:06:43 +0000
+Date: Fri, 04 Dec 2026 02:13:31 +0000
 Architectures: amd64
 Components: main
 Acquire-By-Hash: yes
 Description: AmogOS 2 Pro applications and versioned system updates for Debian 13
 SHA256:
- c79ed26851e838f8760ecf6dcf846d9b281d16db0fdeb3c2a611b94e7b8e2209 20003 main/binary-amd64/Packages
- 5ec2e85abe64cf6409ab046451361861c775b23054da9f2ed1a27225282c6776 4290 main/binary-amd64/Packages.gz
- aff98df3f7f7e751259fb5296e9fb2ec3dd24b87f24c436d409325fff30576f9 3988 main/binary-amd64/Packages.xz
+ 573a2f1bc02f15392a68fe1cfc0ec4a38990700560e31680b3f240f3fc8c0eb4 20811 main/binary-amd64/Packages
+ effe1778e7c9d18bfbd4a15b869ee483e9b70aee8614b09385222d7b0e2306fc 4406 main/binary-amd64/Packages.gz
+ ef0550626546f8ffea64847035d3226e6ff17455c24010bc327c07f00be59c9d 4080 main/binary-amd64/Packages.xz
 SHA512:
- 37d7076a651a92c22f32ab3f535d08ec04f958b8fe304c0a31646c8836231291bf23d28d06dfba95ddf32ed4d089fd1e7c12ce98a57e31553f27d9f47267a399 20003 main/binary-amd64/Packages
- 69d05c2b40cab6626f2298ed22d3e161f8a2e955aaab898798eed40bbf162c96f95126fa247f0818864b56c4e014d31be97d12956bc261e293179eb399e3b380 4290 main/binary-amd64/Packages.gz
- a85f52ffa08ac7eda2ef2bbfa3edf381c6bbb2486a51be94ab7d92fbf5cf231ef9994563ec64492429b714d14a5e8855e117fe71715074c32c8f487214bc3642 3988 main/binary-amd64/Packages.xz
+ 7fd3f0fc3d64a57a94696ccc84b6e48849caebcf3863e6aeb26b2a0c5677bed21cc2e993634c0f4f158815fdaa1ee3507b1a4720534fd600639546374b436c18 20811 main/binary-amd64/Packages
+ e2eb46052cf081a722ad942a0bfaacd03a1833c3b5c1c3ae27c93d3fc0138821cd391a2a844621eb92393b77a112c0e0238d2b35e3ef4b25a7c527bba477c0df 4406 main/binary-amd64/Packages.gz
+ 8493ec6555e7d45e3b71e04dc6617bd41eb418f9b017e019749789e5edacdd2ffbe706fcf6ce4e610f91971f91472202c78f028eb1d50650ea60b91ebd95718c 4080 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYIAB0WIQStDeuVRi2/TGxPOlVxRHAT+vLHdAUCawY0owAKCRBxRHAT+vLH
-dH08AQCUVi2+zZIKImubnYmMDIWkmW3n7EQFrJTNMTiUvvFJNgEAoyp52lt4tPf/
-pJ8xSQsbNztzL/qPqsU1sF2HqWZXOAE=
-=3LK7
+iHUEARYIAB0WIQStDeuVRi2/TGxPOlVxRHAT+vLHdAUCaxIhywAKCRBxRHAT+vLH
+dPe7AP9uCRXvOMot2rL9kfzCNqjaDjj+sAmfrxTIYlH/TDFdfAD/WasSOtOl51Zw
+KWytDlimdQ85l41Ivzm13uCZemU86QQ=
+=Iipw
 -----END PGP SIGNATURE-----
